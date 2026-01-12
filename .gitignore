@@ -1,0 +1,38 @@
+# User configuration overrides
+theme.conf.user
+
+# Large media files (users should add their own)
+Assets/*.mp4
+Assets/*.jpg
+Assets/*.png
+Assets/*.jpeg
+Assets/*.webm
+
+# Exception: Example media files are included
+!Assets/background.mp4
+!Assets/background.jpg
+
+# Font files (users should download their own)
+Assets/fonts/*.otf
+Assets/fonts/*.ttf
+Assets/fonts/*.woff
+Assets/fonts/*.woff2
+
+# Exception: Font Awesome is bundled with theme
+!Assets/fonts/Font\ Awesome*.otf
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.backup
+
