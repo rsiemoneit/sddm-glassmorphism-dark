@@ -1,0 +1,93 @@
+# Example user configuration file
+# Copy this to theme.conf.user and customize as needed
+# theme.conf.user will override settings in theme.conf
+
+[General]
+
+# ===== COLOR SCHEMES =====
+# Uncomment one of these or create your own!
+
+# Charcoal Gray (default)
+# AccentColor=#7F8C8D
+
+# Blue
+# AccentColor=#0984E3
+
+# Cyan
+# AccentColor=#00CEC9
+
+# Green
+# AccentColor=#00B894
+
+# Red
+# AccentColor=#D63031
+
+# Orange
+# AccentColor=#E17055
+
+# Pink
+# AccentColor=#FD79A8
+
+# Yellow
+# AccentColor=#FDCB6E
+
+# Custom (enter your own hex color)
+# AccentColor=#YOUR_COLOR
+
+
+# ===== TYPOGRAPHY =====
+# Font=Roboto
+# FontSize=14
+
+
+# ===== GLASS EFFECT =====
+# Make glass effect more transparent
+# GlassOpacity=0.4
+
+# Reduce blur for better performance
+# GlassBlurRadius=32
+
+
+# ===== BACKGROUND =====
+# Use only static background (no video)
+# Background="background.jpg"
+# BackgroundFallback="background.jpg"
+
+
+# ===== UI DIMENSIONS =====
+# LoginPanelWidth=450
+# ButtonRadius=15
+
+
+# ===== WEATHER WIDGET =====
+# IMPORTANT: Weather widget requires BOTH conditions:
+#  1. WeatherEnabled=true
+#  2. Valid API key (see options below)
+# Widget will not display if either is missing!
+
+# Enable weather widget
+# WeatherEnabled=true
+
+# API Key - Two options:
+#
+# Option A (More Secure): Use environment variable
+# Create /etc/sddm.conf.d/weather.conf with:
+# [General]
+# GreeterEnvironment=SDDM_WEATHER_API_KEY=YOUR_API_KEY
+# Then leave WeatherApiKey empty below
+#
+# Option B (Simpler): Store in config file
+# Get your free API key from: https://openweathermap.org/api
+# WeatherApiKey=YOUR_API_KEY_HERE
+
+# Location (City,CountryCode or City or coordinates)
+# WeatherLocation=Berlin,DE
+# WeatherLocation=New York,US
+# WeatherLocation=London,GB
+
+# Units: metric (Celsius) or imperial (Fahrenheit)
+# WeatherUnits=metric
+
+# Update interval in minutes
+# WeatherUpdateInterval=30
+

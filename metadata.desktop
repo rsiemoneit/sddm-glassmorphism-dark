@@ -1,0 +1,14 @@
+[SddmGreeterTheme]
+Name=Glassmorphism Dark
+Description=Modern SDDM theme with video background, glassmorphism effects and dark color scheme
+Author=Ronny
+Copyright=(c) 2026
+License=MIT
+Type=sddm-theme
+Version=1.0
+Website=
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=glassmorphism-dark
+Theme-API=2.0
+
